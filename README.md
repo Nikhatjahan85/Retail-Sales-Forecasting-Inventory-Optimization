@@ -50,15 +50,14 @@ It implements a complete pipeline from data simulation to visualization.
 
 ## Visualization Preview
 
-
 ### Sales Forecast
-![Sales Forecast](https://github.com/Nikhatjahan85/Retail-Sales-Forecasting/blob/main/data/images/forecasting.png)
+![Sales Forecast](images/forecasting.png)
 
 ### Inventory Optimization
-![Inventory](https://github.com/Nikhatjahan85/Retail-Sales-Forecasting/blob/main/data/images/inventory.png)
+![Inventory](images/inventory.png)
 
 ### Simulation Output
-![Simulation](https://github.com/Nikhatjahan85/Retail-Sales-Forecasting/blob/main/data/images/simulation_output.png)
+![Simulation](images/simulation_output.png)
 
 
 
