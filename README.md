@@ -145,9 +145,11 @@ pip install -r requirements.txt
 3. Run Main Pipeline
 
 python main.py
+
+
 4. Run Dashboard
 
-streamlit run app/app.py
+streamlit run app.py
 
 
 ## Future Improvements
