@@ -1,9 +1,9 @@
 ## 📊 AI Retail Sales Forecasting & Inventory Optimization System
 
 
-🔗 [GitHub Repository](https://github.com/Nikhatjahan85/Retail-Sales-Forecasting)  
-📊 [Dataset](https://www.kaggle.com/competitions/store-sales-time-series-forecasting)  
-🚀 [Live Dashboard](https://your-streamlit-app-link)
+ ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
+![GitHub](https://img.shields.io/badge/GitHub-Repository-black?logo=github)
+![Streamlit](https://img.shields.io/badge/Streamlit-App-red?logo=streamlit)
 
 
 ## Overview
