@@ -1,6 +1,5 @@
 ## 📊 AI Retail Sales Forecasting & Inventory Optimization System
 
-
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
 ![GitHub](https://img.shields.io/badge/GitHub-Repository-black?logo=github)
 ![Streamlit](https://img.shields.io/badge/Streamlit-App-red?logo=streamlit)
